@@ -443,7 +443,7 @@ def render_video():
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == 'test':
+    if len(sys.argv) > 1 and sys.argv[1] == 'test':
         render_test([3.75, 11.25, 18.75, 26.25, 33.75, 41.25, 48.75, 56.25],
                     '/tmp/astral-test2')
     else:
